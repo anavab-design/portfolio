@@ -1,0 +1,77 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pacientes parados voltando pelo WhatsApp · Ana Victória</title><meta name="description" content="Automação de reativação de contatos para uma clínica: retoma a conversa pelo WhatsApp com quem não voltou, organiza a jornada de recuperação e entrega à recepção só quem respondeu.">
+<meta property="og:title" content="Pacientes parados voltando pelo WhatsApp"><meta property="og:description" content="Automação de reativação de contatos para uma clínica: retoma a conversa pelo WhatsApp com quem não voltou, organiza a jornada de recuperação e entrega à recepção só quem respondeu."><meta property="og:image" content="og.png"><meta name="theme-color" content="#06070a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/diagrams/diagram.css"><link rel="stylesheet" href="../../engine.css">
+<style>:root{--a:#e8578a;--a2:#3ccf8e}</style></head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="prog"></div>
+<header class="bar"><div class="wrap"><a class="who" href="../../index.html">Ana Victória <span>· IA, automação e integrações</span></a><a class="btn" href="#contato">Quero um projeto assim<span class="ar"> →</span></a></div></header>
+<main id="main">
+<section class="hero" aria-label="Abertura"><canvas id="net" aria-hidden="true"></canvas><div class="veil"></div>
+ <div class="wrap"><span class="mono a">Automação · Reativação de pacientes</span>
+ <h1><span class="ln"><span>Pacientes parados</span></span><span class="ln"><span>voltando</span></span><span class="ln"><span>pelo WhatsApp.</span></span></h1>
+ <div class="row"><div><p class="lede">Automação de reativação de contatos para uma clínica: retoma a conversa pelo WhatsApp com quem não voltou, organiza a jornada de recuperação e entrega à recepção só quem respondeu.</p><div class="stackline"><span><img src="../../assets/brand/whatsapp.svg" alt="" >WhatsApp</span><span><img src="../../assets/brand/n8n.svg" alt="" >n8n</span><span><img src="../../assets/brand/openai.svg" alt="" style="filter:invert(1)">OpenAI</span></div></div>
+ <a class="cue mono" href="#problema"><i></i>Role para ver como funciona</a></div></div></section>
+
+<section class="prob" id="problema"><div class="wrap">
+ <span class="mono a" style="display:block;margin-bottom:28px">O problema</span>
+ <p class="big"><span class="w">Contato</span> <span class="w">que</span> <span class="w">não</span> <span class="w">volta</span> <span class="w">é</span> <span class="w">oportunidade</span> <span class="w">perdida,</span> <span class="w">e</span> <span class="w">ninguém</span> <span class="w">tinha</span> <span class="w">tempo</span> <span class="w">de</span> <span class="w">chamar</span> <span class="w">um</span> <span class="w">por</span> <span class="w">um.</span></p>
+ <div class="agit"><div><b>CUSTO 01</b>Base de contatos parada há meses.</div><div><b>CUSTO 02</b>Recepção sem tempo de ligar para cada pessoa.</div><div><b>CUSTO 03</b>Nenhum controle de quem já foi chamado.</div></div>
+ <div class="sol"><span class="mono">A solução</span><p>Uma jornada de reativação no WhatsApp que chama quem não voltou e entrega à recepção quem respondeu, com horário sugerido.</p></div>
+</div></section>
+
+<section class="palco" id="como"><div class="wrap">
+ <div class="head"><span class="mono a" style="display:block;margin-bottom:24px">Como funciona · 3 passos</span><h2>Da base parada ao horário confirmado.</h2></div>
+ <div class="pgrid"><div class="steps"><div class="rail"><i></i></div>
+ <div class="step"><span class="mono a">01 · Seleção</span><h3>Quem não voltou entra na jornada.</h3><p>O fluxo decide quem recebe e quando.</p><div class="ui-m"></div></div><div class="step"><span class="mono a">02 · Retorno</span><h3>A mensagem chama para voltar.</h3><p>E já oferece um horário.</p><div class="ui-m"></div></div><div class="step"><span class="mono a">03 · Recepção</span><h3>Quem respondeu vai para a recepção.</h3><p>A equipe só confirma.</p><div class="ui-m"></div></div>
+ </div><div class="stage" id="stage" aria-live="polite"><div class="frame"></div></div></div>
+</div></section>
+
+
+
+<section class="sec arch" id="arquitetura"><div class="wrap">
+ <div class="top"><div><span class="mono a" style="display:block;margin-bottom:24px">Arquitetura</span><h2>As peças e como conversam.</h2></div><p>Da base parada ao horário confirmado: seleção, mensagem de retorno, conversa e recepção.</p></div>
+ <div class="panel"><div class="dg" data-diagram data-icon-base="../../assets/icons"><script type="application/json">{"layout":"timeline","alt":"Da base parada ao horário confirmado: seleção, mensagem de retorno, conversa e recepção.","steps":[{"label":"Base parada","sub":"contatos","icon":"ui:users"},{"label":"Seleção","sub":"quem e quando","icon":"n8n"},{"label":"Mensagem","sub":"WhatsApp","icon":"whatsapp"},{"label":"Conversa","sub":"horário","icon":"ui:message-square"},{"label":"Recepção","sub":"confirma","icon":"ui:calendar-check"}],"ground":"dots"}</script></div></div>
+ <div class="tools"><button class="btn" id="dg-still" type="button">Pausar animação</button><a class="btn" href="arquitetura.png" download>Baixar versão estática</a></div>
+</div></section>
+
+<section class="hz" id="decisoes" aria-label="Decisões técnicas"><div class="track" style="padding-block:14vh">
+ <div class="intro"><span class="mono a" style="margin-bottom:24px">Decisões</span><h2 style="font:500 clamp(38px,4.4vw,72px)/1 var(--font-display);letter-spacing:-.045em">O que fez a diferença.</h2><p style="color:var(--muted);margin-top:20px;max-width:30ch">Cada escolha tem um motivo e um custo. Aqui estão as principais.</p></div>
+ <article class="dcard"><div class="n">01</div><div><h3>Começar pela base existente</h3><p>recuperar quem já conhece a clínica custa menos</p></div></article><article class="dcard"><div class="n">02</div><div><h3>Recepção recebe só quem respondeu</h3><p>a equipe confirma em vez de procurar</p></div></article>
+</div></section>
+
+<section class="sec" id="antes-depois"><div class="wrap">
+ <span class="mono a" style="display:block;margin-bottom:24px">Antes e depois</span><h2 style="margin-bottom:40px">Arraste para comparar.</h2>
+ <div class="ba" style="--x:50%"><div class="side before"><span class="mono">Antes</span><h3>Como era</h3><ul><li>Base de contatos parada</li><li>Recepção sem tempo de ligar para cada um</li><li>Nenhum controle de quem já foi chamado</li></ul></div>
+ <div class="side after"><span class="mono a">Depois</span><h3>Como ficou</h3><ul><li>Mensagens de retorno saindo pela automação</li><li>Jornada de recuperação organizada</li><li>Recepção recebe só quem respondeu</li></ul></div>
+ <div class="handle"><button type="button" aria-label="Arraste ou use as setas para comparar antes e depois">↔</button></div></div>
+</div></section>
+
+<section class="sec res" id="resultado"><div class="wrap">
+ <span class="mono a" style="display:block;margin-bottom:24px">Para o negócio</span><h2>O que muda na operação.</h2>
+ <div class="grid"><div class="bn"><b>Receita da base</b><p>quem já conhece a clínica</p></div><div class="bn"><b>Recepção focada</b><p>só confirma horários</p></div><div class="bn"><b>Controle</b><p>quem foi chamado e quando</p></div></div>
+ <div class="honest">
+ <div><span class="mono">O que muda</span><ul><li>Pacientes inativos voltando à agenda</li></ul></div></div>
+</div></section>
+
+<section class="sec docs" id="documentacao"><div class="wrap">
+ <span class="mono a" style="display:block;margin-bottom:24px">Documentação técnica</span><h2>Para quem quer entender por dentro.</h2>
+ <div class="dgrid"><nav aria-label="Seções da documentação"><a href="#doc-visao">Visão geral</a><a href="#doc-problema">Problema identificado</a><a href="#doc-solucao">Solução desenvolvida</a><a href="#doc-arquitetura">Arquitetura</a><a href="#doc-tecnologias">Tecnologias</a><a href="#doc-funcionalidades">Funcionalidades</a><a href="#doc-decisoes">Decisões técnicas</a><a href="#doc-resultados">Resultados</a><a href="#doc-limites">Limitações e dependências</a></nav>
+ <article><section id="doc-visao"><h3>Visão geral</h3><p>Automação de reativação de contatos para uma clínica.</p></section><section id="doc-problema"><h3>Problema identificado</h3><p>Base de contatos inativa e sem tempo da equipe para retomar.</p></section><section id="doc-solucao"><h3>Solução desenvolvida</h3><p>Jornada de recuperação no WhatsApp com entrega à recepção.</p></section><section id="doc-arquitetura"><h3>Arquitetura</h3><p>Base de contatos → fluxo n8n → WhatsApp → conversa → recepção.</p></section><section id="doc-tecnologias"><h3>Tecnologias</h3><div class="chips"><span>WhatsApp</span><span>n8n</span><span>OpenAI</span></div></section><section id="doc-funcionalidades"><h3>Funcionalidades</h3><ul><li>Estratégia de reativação</li><li>Mensagens automáticas no WhatsApp</li><li>Jornada de recuperação de oportunidades</li><li>Entrega à recepção</li></ul></section><section id="doc-decisoes"><h3>Decisões técnicas</h3><ul><li><b>Começar pela base existente:</b> recuperar quem já conhece a clínica custa menos</li><li><b>Recepção recebe só quem respondeu:</b> a equipe confirma em vez de procurar</li></ul></section><section id="doc-resultados"><h3>Resultados</h3><p>Nenhum resultado medido foi consolidado ainda para este case.</p><p style="margin-top:12px"><b>Esperado:</b></p><ul><li>Pacientes inativos voltando à agenda</li></ul></section><section id="doc-limites"><h3>Limitações e dependências</h3><ul><li>Mensagens ativas seguem as regras do WhatsApp</li></ul></section></article></div>
+</div></section>
+
+<section class="cta" id="contato"><div class="wrap">
+ <span class="mono a" style="display:block;margin-bottom:28px">Clínicas, consultórios e negócios de serviço com base de clientes inativos.</span>
+ <h2>Quer isso rodando no seu negócio?</h2>
+ <div class="acts"><span class="mag"><a class="btn solid" href="mailto:anasavab@gmail.com">Falar sobre um projeto <span class="ar">→</span></a></span><a class="btn" href="#documentacao">Ler a documentação</a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>Ana Victória · IA, automação e integrações</span><span>Telas com dados fictícios · cliente descrito de forma genérica</span></div></footer>
+<script>window.BASE='../../';window.CASE={"slug":"reativacao-pacientes","cor":"#e8578a","tinta":"#ffffff","categoria":"Automação · Reativação de pacientes","capa":"Pacientes parados voltando pelo WhatsApp","capa_curta":"Reativação de pacientes","titulo":"Uma automação que reativa pelo WhatsApp os contatos parados de uma clínica e devolve oportunidades à agenda","sub":"A clínica tinha uma base de contatos que não voltou. A automação retoma a conversa, organiza a jornada de recuperação e entrega à recepção quem respondeu.","status":"Em produção","stack":["whatsapp","n8n","openai"],"mock":"chat","antes":{"frase":"Contato que não volta é oportunidade perdida, e ninguém tinha tempo de chamar um por um.","dores":["Base de contatos parada","Recepção sem tempo de ligar para cada um","Nenhum controle de quem já foi chamado"]},"depois":["Mensagens de retorno saindo pela automação","Jornada de recuperação organizada","Recepção recebe só quem respondeu"],"fluxo":[{"ic":"ui:users","t":"Base parada","d":"Contatos que não voltaram."},{"ic":"n8n","t":"Fluxo","d":"Organiza quem recebe e quando."},{"ic":"whatsapp","t":"WhatsApp","d":"Mensagem de retorno e conversa."},{"ic":"ui:calendar-check","t":"Recepção","d":"Confirma o horário de quem respondeu."}],"decisoes":[["Começar pela base que já existe","Recuperar quem já conhece a clínica custa menos que conquistar um contato novo."],["A recepção recebe só quem respondeu","A equipe confirma horários em vez de procurar quem chamar."]],"provas":[["1","jornada de recuperação organizada"],["24h","respostas no WhatsApp"]],"diagrama":{"layout":"timeline","alt":"Da base parada ao horário confirmado: seleção, mensagem de retorno, conversa e recepção.","steps":[{"label":"Base parada","sub":"contatos","icon":"ui:users"},{"label":"Seleção","sub":"quem e quando","icon":"n8n"},{"label":"Mensagem","sub":"WhatsApp","icon":"whatsapp"},{"label":"Conversa","sub":"horário","icon":"ui:message-square"},{"label":"Recepção","sub":"confirma","icon":"ui:calendar-check"}]},"chat":{"nome":"Clínica · retorno","msgs":[["ia","Oi! Faz um tempo desde a sua última consulta. Quer que eu veja um horário para a sua avaliação?"],["c","Quero sim, de manhã é melhor"],["ia","Tenho quinta às 9h ou sexta às 10h. Qual fica melhor?"],["c","Quinta"],["s","Contato reativado · enviado à recepção para confirmar"]]},"case":{"acento":"#e8578a","kicker":"Automação · Reativação de pacientes","headline":["Pacientes parados","voltando","pelo WhatsApp."],"lede":"Automação de reativação de contatos para uma clínica: retoma a conversa pelo WhatsApp com quem não voltou, organiza a jornada de recuperação e entrega à recepção só quem respondeu.","para_quem":"Clínicas, consultórios e negócios de serviço com base de clientes inativos.","pas":{"problema":"Contato que não volta é oportunidade perdida, e ninguém tinha tempo de chamar um por um.","agitacao":["Base de contatos parada há meses.","Recepção sem tempo de ligar para cada pessoa.","Nenhum controle de quem já foi chamado."],"solucao":"Uma jornada de reativação no WhatsApp que chama quem não voltou e entrega à recepção quem respondeu, com horário sugerido."},"palco_titulo":"Da base parada ao horário confirmado.","palco":[{"rot":"Seleção","tit":"Quem não voltou entra na jornada.","txt":"O fluxo decide quem recebe e quando.","ui":"log","linhas":["base carregada · contatos inativos","jornada de retorno · lote do dia","mensagens agendadas"]},{"rot":"Retorno","tit":"A mensagem chama para voltar.","txt":"E já oferece um horário.","ui":"chat","n":3},{"rot":"Recepção","tit":"Quem respondeu vai para a recepção.","txt":"A equipe só confirma.","ui":"chat","n":5}],"beneficios":[["Receita da base","quem já conhece a clínica"],["Recepção focada","só confirma horários"],["Controle","quem foi chamado e quando"]],"medido":[],"esperado":["Pacientes inativos voltando à agenda"],"lacunas":[],"docs":{"visao":"Automação de reativação de contatos para uma clínica.","problema":"Base de contatos inativa e sem tempo da equipe para retomar.","solucao":"Jornada de recuperação no WhatsApp com entrega à recepção.","arquitetura":"Base de contatos → fluxo n8n → WhatsApp → conversa → recepção.","tecnologias":["WhatsApp","n8n","OpenAI"],"funcionalidades":["Estratégia de reativação","Mensagens automáticas no WhatsApp","Jornada de recuperação de oportunidades","Entrega à recepção"],"decisoes":[["Começar pela base existente","recuperar quem já conhece a clínica custa menos"],["Recepção recebe só quem respondeu","a equipe confirma em vez de procurar"]],"limites":["Mensagens ativas seguem as regras do WhatsApp"]}},"telas":[],"videos":[]}</script>
+<script src="../../vendor/gsap.min.js"></script><script src="../../vendor/ScrollTrigger.min.js"></script><script src="../../vendor/lenis.min.js"></script>
+<script type="module" src="../../assets/diagrams/mount.js"></script>
+<script src="../../engine.js"></script>
+</body></html>
